@@ -20,13 +20,13 @@
       "url": "https://github.com/mofeng-git/One-KVM/releases/tag/v261208"
     },
     "router-for-me/CLIProxyAPI": {
-      "name": "v8.1.28",
+      "name": "v8.1.29",
       "prerelease": false,
-      "published_at": "2026-12-16T02:24:30Z",
-      "recorded_at": "2026-12-16T05:50:52Z",
-      "release_id": 484169608,
-      "tag_name": "v8.1.28",
-      "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.28"
+      "published_at": "2026-12-16T13:48:53Z",
+      "recorded_at": "2026-12-16T16:57:55Z",
+      "release_id": 484874907,
+      "tag_name": "v8.1.29",
+      "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.29"
     },
     "seakee/CPA-Manager-Plus": {
       "name": "v1.14.14",
@@ -38,6 +38,6 @@
       "url": "https://github.com/cpamp-hq/cpamp/releases/tag/v1.14.14"
     }
   },
-  "updated_at": "2026-12-16T05:50:54Z",
+  "updated_at": "2026-12-16T16:57:56Z",
   "version": 1
 }
