@@ -11,22 +11,22 @@
       "url": "https://github.com/komari-monitor/komari/releases/tag/1.6.2"
     },
     "mofeng-git/One-KVM": {
-      "name": "One-KVM Rust 0.2.9（v261101）",
+      "name": "One-KVM Rust 0.3.0（v261208）",
       "prerelease": false,
-      "published_at": "2026-11-01T09:40:43Z",
-      "recorded_at": "2026-11-01T13:01:51Z",
-      "release_id": 430456032,
-      "tag_name": "v261101",
-      "url": "https://github.com/mofeng-git/One-KVM/releases/tag/v261101"
+      "published_at": "2026-12-08T15:12:37Z",
+      "recorded_at": "2026-12-16T05:50:50Z",
+      "release_id": 473917526,
+      "tag_name": "v261208",
+      "url": "https://github.com/mofeng-git/One-KVM/releases/tag/v261208"
     },
     "router-for-me/CLIProxyAPI": {
-      "name": "v8.1.27",
+      "name": "v8.1.28",
       "prerelease": false,
-      "published_at": "2026-12-14T15:34:51Z",
-      "recorded_at": "2026-12-15T11:56:01Z",
-      "release_id": 481873322,
-      "tag_name": "v8.1.27",
-      "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.27"
+      "published_at": "2026-12-16T02:24:30Z",
+      "recorded_at": "2026-12-16T05:50:52Z",
+      "release_id": 484169608,
+      "tag_name": "v8.1.28",
+      "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.1.28"
     },
     "seakee/CPA-Manager-Plus": {
       "name": "v1.14.14",
@@ -38,6 +38,6 @@
       "url": "https://github.com/cpamp-hq/cpamp/releases/tag/v1.14.14"
     }
   },
-  "updated_at": "2026-12-15T11:56:04Z",
+  "updated_at": "2026-12-16T05:50:54Z",
   "version": 1
 }
