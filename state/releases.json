@@ -4,11 +4,11 @@
     "komari-monitor/komari": {
       "name": "",
       "prerelease": false,
-      "published_at": "2026-12-19T08:11:38Z",
-      "recorded_at": "2026-12-19T13:58:23Z",
-      "release_id": 488899955,
-      "tag_name": "1.7.0",
-      "url": "https://github.com/komari-monitor/komari/releases/tag/1.7.0"
+      "published_at": "2026-12-29T03:33:39Z",
+      "recorded_at": "2026-12-29T03:56:05Z",
+      "release_id": 501819359,
+      "tag_name": "1.7.1",
+      "url": "https://github.com/komari-monitor/komari/releases/tag/1.7.1"
     },
     "mofeng-git/One-KVM": {
       "name": "One-KVM Rust 0.3.0（v261208）",
@@ -38,6 +38,6 @@
       "url": "https://github.com/cpamp-hq/cpamp/releases/tag/v1.14.14"
     }
   },
-  "updated_at": "2026-12-28T21:02:28Z",
+  "updated_at": "2026-12-29T03:56:08Z",
   "version": 1
 }
