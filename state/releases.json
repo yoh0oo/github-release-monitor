@@ -20,24 +20,24 @@
       "url": "https://github.com/mofeng-git/One-KVM/releases/tag/v261208"
     },
     "router-for-me/CLIProxyAPI": {
-      "name": "v8.2.0",
+      "name": "v8.2.1",
       "prerelease": false,
-      "published_at": "2027-01-01T01:52:10Z",
-      "recorded_at": "2027-01-01T09:33:29Z",
-      "release_id": 506027625,
-      "tag_name": "v8.2.0",
-      "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.2.0"
+      "published_at": "2027-01-02T10:46:57Z",
+      "recorded_at": "2027-01-02T13:24:07Z",
+      "release_id": 507505950,
+      "tag_name": "v8.2.1",
+      "url": "https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.2.1"
     },
     "seakee/CPA-Manager-Plus": {
-      "name": "v2.0.4",
+      "name": "v2.0.5",
       "prerelease": false,
-      "published_at": "2027-01-01T08:36:53Z",
-      "recorded_at": "2027-01-01T09:33:31Z",
-      "release_id": 506278602,
-      "tag_name": "v2.0.4",
-      "url": "https://github.com/cpamp-hq/cpamp/releases/tag/v2.0.4"
+      "published_at": "2027-01-02T08:27:04Z",
+      "recorded_at": "2027-01-02T13:24:09Z",
+      "release_id": 507396136,
+      "tag_name": "v2.0.5",
+      "url": "https://github.com/cpamp-hq/cpamp/releases/tag/v2.0.5"
     }
   },
-  "updated_at": "2027-01-01T09:33:31Z",
+  "updated_at": "2027-01-02T13:24:09Z",
   "version": 1
 }
